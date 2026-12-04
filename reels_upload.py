@@ -46,8 +46,16 @@ def _dump_resp(tag, resp):
     print(f"    [{tag}] body: {resp.text[:500]}")
 
 
-def upload_container(ig_user_id, token, file_path, caption, thumb_offset=3000, verbose=False):
+def upload_container(ig_user_id, token, file_path, caption, thumb_offset=None, verbose=False):
     """① 컨테이너 생성 ② 바이트 업로드 ③ 처리 폴링(FINISHED까지). 컨테이너 id 반환. 발행 안 함."""
+    if thumb_offset is None or int(thumb_offset) <= 500:
+        try:
+            from thumbnail_picker import analyze_video_thumbnail
+            tinfo = analyze_video_thumbnail(file_path)
+            thumb_offset = int(tinfo["offset_ms"])
+            print(f"    🎯 IG 자동 썸네일 선정: {thumb_offset}ms | {tinfo.get('reason', '')}")
+        except Exception:
+            thumb_offset = 5000 if thumb_offset is None else thumb_offset
     size = os.path.getsize(file_path)
     # 1) 컨테이너(REELS, resumable)
     payload = {
@@ -95,7 +103,7 @@ def upload_container(ig_user_id, token, file_path, caption, thumb_offset=3000, v
     return cid
 
 
-def publish_reel(ig_user_id, token, file_path, caption, thumb_offset=3000, attempts=2):
+def publish_reel(ig_user_id, token, file_path, caption, thumb_offset=None, attempts=2):
     # attempts=2: rupload 400은 러너(IP)별 복불복이라 같은 런 안 재시도는 거의 무의미 —
     # 진짜 재시도는 워크플로의 "Retry on fresh runner"(새 러너 재디스패치)가 담당.
     """업로드(컨테이너 FINISHED까지) 후 ④ 발행. media id 반환.
@@ -118,11 +126,9 @@ def publish_reel(ig_user_id, token, file_path, caption, thumb_offset=3000, attem
     return r.json()["id"]
 
 
-# 릴스 CTA 댓글 — IG는 댓글·캡션 링크가 클릭 안 되므로 유튜브 채널명을 각인 + 프로필 링크 유도.
+# 릴스 CTA 댓글 — 유튜브 타채널 안내 제거, 유니스터디 정규강의 직링크만 유지.
 IG_CTA_COMMENT = (
-    "풀강의 👉 유튜브 leehyun_calc\n"
-    "▶ 자세한 강의: 유튜브에서 leehyun_calc 검색\n"
-    "📚 정규강의·수학 컨설팅: 프로필 링크"
+    "📚 유니스터디 정규강의: https://www.unistudy.co.kr/course/detail/11473"
 )
 
 
@@ -135,12 +141,9 @@ def post_comment(media_id, token, text=IG_CTA_COMMENT):
     return r.json().get("id")
 
 
-# ★ 캡션 CTA(자동 삽입) — IG는 링크가 클릭 안 되므로 댓글이든 캡션이든 효과 동일한데,
-#   캡션은 권한 없이 100% 자동이라 이쪽을 정본으로 씀(댓글은 권한 생기면 보너스).
-#   해시태그 앞(본문 끝)에 삽입해 첫 화면 '더 보기' 근처에서 읽히게 함.
+# ★ 캡션 CTA(자동 삽입) — 해시태그 앞(본문 끝)에 삽입해 첫 화면 '더 보기' 근처에서 읽히게 함.
 IG_CTA_CAPTION = (
-    "▶ 자세한 풀강의: 유튜브 leehyun_calc\n"
-    "📚 정규강의·수학 컨설팅: 프로필 링크"
+    "📚 유니스터디 정규강의: https://www.unistudy.co.kr/course/detail/11473"
 )
 
 
@@ -149,7 +152,7 @@ def with_cta(caption, cta=IG_CTA_CAPTION):
        해시태그 블록이 있으면 그 '앞'에, 없으면 맨 끝에 붙인다."""
     if not caption:
         return cta
-    if "leehyun_calc" in caption:          # 이미 CTA 있음
+    if "unistudy.co.kr" in caption:       # 이미 CTA 있음
         return caption
     lines = caption.rstrip().split("\n")
     # 마지막 해시태그 줄들을 찾아 그 앞에 삽입
@@ -286,7 +289,7 @@ def main():
             continue
         print(f"⬆️  {r['file']}")
         try:
-            offset = r.get("thumb_offset", 3000)
+            offset = r.get("thumb_offset")
             mid = publish_reel(ig, token, path, with_cta(r.get("caption", "")), thumb_offset=offset)
             state[r["file"]] = {"mediaId": mid, "at": now.isoformat()}
             save_state(state)
