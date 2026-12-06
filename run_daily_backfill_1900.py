@@ -70,21 +70,21 @@ def has_title(title: str, title_set: set) -> bool:
 
 
 def fetch_channel_titles(token: str, org_id: str, tt_id: str, th_id: str):
-    existing_posts = get_posts_by_status(
-        token, org_id, statuses=["scheduled", "sent"], channel_ids=[tt_id, th_id], limit=100
-    )
     tt_titles, th_titles = set(), set()
-    for p in existing_posts:
-        ch_id = p.get("channelId")
-        t = first_line(p.get("text", ""))
-        if not t:
-            continue
-        if ch_id == tt_id:
-            tt_titles.add(t)
-        elif ch_id == th_id:
-            src = ((p.get("assets") or [{}])[0]).get("source", "")
-            if "_th.mp4" in src:
-                th_titles.add(t)
+    for cid, is_th in [(tt_id, False), (th_id, True)]:
+        posts = get_posts_by_status(
+            token, org_id, statuses=["scheduled", "sent"], channel_ids=[cid], limit=100
+        )
+        for p in posts:
+            t = first_line(p.get("text", ""))
+            if not t:
+                continue
+            if not is_th:
+                tt_titles.add(t)
+            else:
+                src = ((p.get("assets") or [{}])[0]).get("source", "")
+                if "_th.mp4" in src:
+                    th_titles.add(t)
     return tt_titles, th_titles
 
 
