@@ -89,7 +89,7 @@ def main() -> int:
     tt_titles = set()
     th_titles = set()
     for p in existing_posts:
-        ch_id = (p.get("channel") or {}).get("id")
+        ch_id = p.get("channelId")
         t = first_line(p.get("text", ""))
         if not t:
             continue
@@ -123,8 +123,8 @@ def main() -> int:
         sched_posts = get_posts_by_status(
             token, org_id, statuses=["scheduled"], channel_ids=[tt_id, th_id], limit=50
         )
-        used_tt = sum(1 for p in sched_posts if (p.get("channel") or {}).get("id") == tt_id)
-        used_th = sum(1 for p in sched_posts if (p.get("channel") or {}).get("id") == th_id)
+        used_tt = sum(1 for p in sched_posts if p.get("channelId") == tt_id)
+        used_th = sum(1 for p in sched_posts if p.get("channelId") == th_id)
         free_slots = max(0, BUFFER_SCHEDULE_LIMIT - max(used_tt, used_th))
         count = min(args.pre_schedule_count, free_slots, len(pending))
         log(f"Pre-schedule mode: used_tt={used_tt}, used_th={used_th}, free_slots={free_slots}, target={count}")
@@ -149,8 +149,8 @@ def main() -> int:
         sched_posts = get_posts_by_status(
             token, org_id, statuses=["scheduled"], channel_ids=[tt_id, th_id], limit=50
         )
-        used_tt = sum(1 for p in sched_posts if (p.get("channel") or {}).get("id") == tt_id)
-        used_th = sum(1 for p in sched_posts if (p.get("channel") or {}).get("id") == th_id)
+        used_tt = sum(1 for p in sched_posts if p.get("channelId") == tt_id)
+        used_th = sum(1 for p in sched_posts if p.get("channelId") == th_id)
         free_slots = max(0, BUFFER_SCHEDULE_LIMIT - max(used_tt, used_th))
 
         if free_slots <= 0:
@@ -190,6 +190,7 @@ def _schedule_one(token, tt_id, th_id, item, due_kst_iso, due_utc,
     iid = item["id"]
     title = item["title"].strip()
     url = item["github_raw_url"]
+    th_url = item.get("threads_github_raw_url") or url
     offset = int(item.get("thumb_offset_ms", 3000))
 
     if dry_run:
@@ -210,7 +211,7 @@ def _schedule_one(token, tt_id, th_id, item, due_kst_iso, due_utc,
 
     if title not in th_titles:
         res_th = schedule_post_for_service(
-            token, th_id, "threads", item["threads_caption"], url, due_utc, thumbnail_offset=offset
+            token, th_id, "threads", item["threads_caption"], th_url, due_utc, thumbnail_offset=offset
         )
         if res_th.get("__typename") != "PostActionSuccess":
             log(f"ERROR threads {iid}: {res_th}")
