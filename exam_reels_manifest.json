@@ -162,24 +162,6 @@
     "youtube_duration_s": 63.4
   },
   {
-    "key": "m03_speed_vs_vel",
-    "ep": "m03",
-    "title": "곡선 길이에 속도 r'(t) 적분하면 틀립니다, 속력 |r'(t)| 필수 [미적분 함정]",
-    "banner_l1": "곡선 길이에 속도 r'(t) 적분했나요?",
-    "banner_l2": "속도 말고 절댓값 씌운 속력 |r'(t)| 필수!",
-    "master": "/Users/jiwoo/Movies/이현쇼츠_중간_03/곡선 길이에 속도 r'(t) 적분하면 틀립니다, 속력 |r'(t)| 필수 [미적분 함정].mp4",
-    "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_03/곡선 길이에 속도 r'(t) 적분하면 틀립니다, 속력 |r'(t)| 필수 [미적분 함정]_1.17x.mp4",
-    "reel": "/Users/jiwoo/leehyun-reels/compressed_midterm_03/곡선 길이에 속도 r'(t) 적분하면 틀립니다, 속력 |r'(t)| 필수 [미적분 함정]_1.17x.mp4",
-    "thumb": "/Users/jiwoo/leehyun-reels/compressed_midterm_03/thumb_곡선 길이에 속도 r'(t) 적분하면 틀립니다, 속력 |r'(t)| 필수 [미적분 함정]_1.17x.jpg",
-    "thumb_offset_ms": 26133,
-    "duration_s": 50.37,
-    "reel_mb": 6.29,
-    "crf": 23,
-    "multi_segment": false,
-    "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_03/yt_1.17x/곡선 길이에 속도 r'(t) 적분하면 틀립니다, 속력 |r'(t)| 필수 [미적분 함정]_1.17x.mp4",
-    "youtube_duration_s": 50.37
-  },
-  {
     "key": "m03_const_norm_perp",
     "ep": "m03",
     "title": "크기 일정한 벡터는 미분하면 무조건 수직, 10초 증명 [미적분 치트키]",
@@ -254,20 +236,20 @@
   {
     "key": "m05_domain_first_habit",
     "ep": "m05",
-    "title": "분수함수 보자마자 미분부터 하면 함정 직행, 정의역부터 보세요 [미적분 오개념]",
-    "banner_l1": "분수함수 보고 미분부터 하셨나요?",
-    "banner_l2": "정의역 안 보면 (0,0) 함정 걸립니다",
+    "title": "조각함수 보자마자 분수식만 읽으면 함정! (0,0) 정의역 분리부터 체크하세요 [미적분 오개념]",
+    "banner_l1": "조각함수 보자마자 분수식만 읽었나요?",
+    "banner_l2": "(0,0) 분리된 정의역부터 봐야 함정에 안 걸립니다",
     "master": "/Users/jiwoo/Movies/이현쇼츠_중간_05/분수함수 보자마자 미분부터 하면 함정 직행, 정의역부터 보세요 [미적분 오개념].mp4",
-    "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_05/분수함수 보자마자 미분부터 하면 함정 직행, 정의역부터 보세요 [미적분 오개념]_1.17x.mp4",
-    "reel": "/Users/jiwoo/leehyun-reels/compressed_midterm_05/분수함수 보자마자 미분부터 하면 함정 직행, 정의역부터 보세요 [미적분 오개념]_1.17x.mp4",
+    "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_05/조각함수 보자마자 분수식만 읽으면 함정! (0,0) 정의역 분리부터 체크하세요 [미적분 오개념]_1.17x.mp4",
+    "reel": "/Users/jiwoo/leehyun-reels/compressed_midterm_05/조각함수 보자마자 분수식만 읽으면 함정! (0,0) 정의역 분리부터 체크하세요 [미적분 오개념]_1.17x.mp4",
     "thumb": "/Users/jiwoo/leehyun-reels/compressed_midterm_05/thumb_분수함수 보자마자 미분부터 하면 함정 직행, 정의역부터 보세요 [미적분 오개념]_1.17x.jpg",
-    "thumb_offset_ms": 2800,
-    "duration_s": 30.8,
-    "reel_mb": 4.88,
+    "thumb_offset_ms": 10267,
+    "duration_s": 30.7,
+    "reel_mb": 4.46,
     "crf": 23,
     "multi_segment": false,
-    "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_05/yt_1.17x/분수함수 보자마자 미분부터 하면 함정 직행, 정의역부터 보세요 [미적분 오개념]_1.17x.mp4",
-    "youtube_duration_s": 30.8
+    "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_05/yt_1.17x/조각함수 보자마자 분수식만 읽으면 함정! (0,0) 정의역 분리부터 체크하세요 [미적분 오개념]_1.17x.mp4",
+    "youtube_duration_s": 30.7
   },
   {
     "key": "m05_0_over_0_trap",
@@ -333,31 +315,31 @@
     "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_06/dz=Δz로 놓고 풀면 100% 오답! dx=Δx만 가능한 이유 [미적분 오개념]_1.17x.mp4",
     "reel": "/Users/jiwoo/leehyun-reels/compressed_midterm_06/dz=Δz로 놓고 풀면 100% 오답! dx=Δx만 가능한 이유 [미적분 오개념]_1.17x.mp4",
     "thumb": "/Users/jiwoo/leehyun-reels/compressed_midterm_06/thumb_dz=Δz로 놓고 풀면 100% 오답! dx=Δx만 가능한 이유 [미적분 오개념]_1.17x.jpg",
-    "thumb_offset_ms": 1800,
-    "duration_s": 62.17,
-    "reel_mb": 9.29,
+    "thumb_offset_ms": 1600,
+    "duration_s": 62.07,
+    "reel_mb": 8.73,
     "crf": 23,
     "multi_segment": false,
     "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_06/yt_1.17x/dz=Δz로 놓고 풀면 100% 오답! dx=Δx만 가능한 이유 [미적분 오개념]_1.17x.mp4",
-    "youtube_duration_s": 62.17
+    "youtube_duration_s": 62.07
   },
   {
     "key": "m06_approx_why",
     "ep": "m06",
-    "title": "오차 있는데 왜 선형근사를 쓸까? 공학 연산 효율이 살아나는 이유 [미적분]",
-    "banner_l1": "오차 0.0225인데 왜 선형근사를 쓸까?",
-    "banner_l2": "컴퓨터 연산 효율이 폭발하는 진짜 이유",
+    "title": "정확한 Δz 두고 왜 근삿값 dz를 쓸까? 아주 작은 오차로 복잡한 계산 끝내는 이유 [미적분]",
+    "banner_l1": "정확한 Δz 놔두고 왜 근삿값 dz를 쓸까?",
+    "banner_l2": "오차는 고작 0.02! 복잡한 함수 계산이 확 줄어듭니다",
     "master": "/Users/jiwoo/Movies/이현쇼츠_중간_06/오차 있는데 왜 선형근사를 쓸까? 공학 연산 효율이 살아나는 이유 [미적분].mp4",
-    "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_06/오차 있는데 왜 선형근사를 쓸까? 공학 연산 효율이 살아나는 이유 [미적분]_1.17x.mp4",
-    "reel": "/Users/jiwoo/leehyun-reels/compressed_midterm_06/오차 있는데 왜 선형근사를 쓸까? 공학 연산 효율이 살아나는 이유 [미적분]_1.17x.mp4",
+    "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_06/정확한 Δz 두고 왜 근삿값 dz를 쓸까? 아주 작은 오차로 복잡한 계산 끝내는 이유 [미적분]_1.17x.mp4",
+    "reel": "/Users/jiwoo/leehyun-reels/compressed_midterm_06/정확한 Δz 두고 왜 근삿값 dz를 쓸까? 아주 작은 오차로 복잡한 계산 끝내는 이유 [미적분]_1.17x.mp4",
     "thumb": "/Users/jiwoo/leehyun-reels/compressed_midterm_06/thumb_오차 있는데 왜 선형근사를 쓸까? 공학 연산 효율이 살아나는 이유 [미적분]_1.17x.jpg",
-    "thumb_offset_ms": 34133,
-    "duration_s": 51.63,
-    "reel_mb": 9.47,
+    "thumb_offset_ms": 17600,
+    "duration_s": 45.1,
+    "reel_mb": 7.74,
     "crf": 23,
     "multi_segment": false,
-    "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_06/yt_1.17x/오차 있는데 왜 선형근사를 쓸까? 공학 연산 효율이 살아나는 이유 [미적분]_1.17x.mp4",
-    "youtube_duration_s": 51.63
+    "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_중간_06/yt_1.17x/정확한 Δz 두고 왜 근삿값 dz를 쓸까? 아주 작은 오차로 복잡한 계산 끝내는 이유 [미적분]_1.17x.mp4",
+    "youtube_duration_s": 45.1
   },
   {
     "key": "m06_unit_vec_dir_deriv",
@@ -717,13 +699,13 @@
     "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_05/벡터장 면적분에 절댓값 |r_u×r_v| 씌우면 오답! 방향 소멸 함정 [미적분 오개념]_1.17x.mp4",
     "reel": "/Users/jiwoo/leehyun-reels/compressed_final_05/벡터장 면적분에 절댓값 |r_u×r_v| 씌우면 오답! 방향 소멸 함정 [미적분 오개념]_1.17x.mp4",
     "thumb": "/Users/jiwoo/leehyun-reels/compressed_final_05/thumb_벡터장 면적분에 절댓값 |r_u×r_v| 씌우면 오답! 방향 소멸 함정 [미적분 오개념]_1.17x.jpg",
-    "thumb_offset_ms": 2467,
-    "duration_s": 38.27,
-    "reel_mb": 5.86,
+    "thumb_offset_ms": 16933,
+    "duration_s": 24.33,
+    "reel_mb": 4.01,
     "crf": 23,
     "multi_segment": false,
     "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_05/yt_1.17x/벡터장 면적분에 절댓값 |r_u×r_v| 씌우면 오답! 방향 소멸 함정 [미적분 오개념]_1.17x.mp4",
-    "youtube_duration_s": 38.27
+    "youtube_duration_s": 24.33
   },
   {
     "key": "f05_sec_x_integral",
@@ -753,13 +735,13 @@
     "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_05/∫sec³θ 적분 제자리 회귀할 때, 공식 외우지 않고 10초 해결 [미적분 팁]_1.17x.mp4",
     "reel": "/Users/jiwoo/leehyun-reels/compressed_final_05/∫sec³θ 적분 제자리 회귀할 때, 공식 외우지 않고 10초 해결 [미적분 팁]_1.17x.mp4",
     "thumb": "/Users/jiwoo/leehyun-reels/compressed_final_05/thumb_∫sec³θ 적분 제자리 회귀할 때, 공식 외우지 않고 10초 해결 [미적분 팁]_1.17x.jpg",
-    "thumb_offset_ms": 19800,
-    "duration_s": 60.8,
-    "reel_mb": 8.22,
+    "thumb_offset_ms": 26767,
+    "duration_s": 60.7,
+    "reel_mb": 8.0,
     "crf": 23,
     "multi_segment": false,
     "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_05/yt_1.17x/∫sec³θ 적분 제자리 회귀할 때, 공식 외우지 않고 10초 해결 [미적분 팁]_1.17x.mp4",
-    "youtube_duration_s": 60.8
+    "youtube_duration_s": 60.7
   },
   {
     "key": "f06_green_cond_two",
@@ -844,12 +826,12 @@
     "reel": "/Users/jiwoo/leehyun-reels/compressed_final_07/곡면 5개 합칠 때 S1+S2 쓰면 감점! 집합이라 반드시 합집합 ∪ [서술형]_1.17x.mp4",
     "thumb": "/Users/jiwoo/leehyun-reels/compressed_final_07/thumb_곡면 5개 합칠 때 S1+S2 쓰면 감점! 집합이라 반드시 합집합 ∪ [서술형]_1.17x.jpg",
     "thumb_offset_ms": 2467,
-    "duration_s": 45.2,
-    "reel_mb": 6.66,
+    "duration_s": 31.07,
+    "reel_mb": 4.26,
     "crf": 23,
     "multi_segment": false,
     "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_07/yt_1.17x/곡면 5개 합칠 때 S1+S2 쓰면 감점! 집합이라 반드시 합집합 ∪ [서술형]_1.17x.mp4",
-    "youtube_duration_s": 45.2
+    "youtube_duration_s": 31.07
   },
   {
     "key": "f07_green_z_equals_k",
@@ -861,13 +843,13 @@
     "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_07/그린정리는 z=0에서만? z=k 평행이동 평면에도 그대로 씁니다 [미적분]_1.17x.mp4",
     "reel": "/Users/jiwoo/leehyun-reels/compressed_final_07/그린정리는 z=0에서만? z=k 평행이동 평면에도 그대로 씁니다 [미적분]_1.17x.mp4",
     "thumb": "/Users/jiwoo/leehyun-reels/compressed_final_07/thumb_그린정리는 z=0에서만? z=k 평행이동 평면에도 그대로 씁니다 [미적분]_1.17x.jpg",
-    "thumb_offset_ms": 1467,
-    "duration_s": 37.43,
-    "reel_mb": 6.17,
+    "thumb_offset_ms": 27933,
+    "duration_s": 37.33,
+    "reel_mb": 5.8,
     "crf": 23,
     "multi_segment": false,
     "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_07/yt_1.17x/그린정리는 z=0에서만? z=k 평행이동 평면에도 그대로 씁니다 [미적분]_1.17x.mp4",
-    "youtube_duration_s": 37.43
+    "youtube_duration_s": 37.33
   },
   {
     "key": "f07_div_curl_rookie",
@@ -879,12 +861,12 @@
     "master_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_07/초보 실수 1위! curl F 발산정리 피적분함수에 div F 넣지 마세요 [미적분]_1.17x.mp4",
     "reel": "/Users/jiwoo/leehyun-reels/compressed_final_07/초보 실수 1위! curl F 발산정리 피적분함수에 div F 넣지 마세요 [미적분]_1.17x.mp4",
     "thumb": "/Users/jiwoo/leehyun-reels/compressed_final_07/thumb_초보 실수 1위! curl F 발산정리 피적분함수에 div F 넣지 마세요 [미적분]_1.17x.jpg",
-    "thumb_offset_ms": 20800,
-    "duration_s": 40.23,
-    "reel_mb": 6.82,
+    "thumb_offset_ms": 22100,
+    "duration_s": 39.1,
+    "reel_mb": 6.17,
     "crf": 23,
-    "multi_segment": false,
+    "multi_segment": true,
     "youtube_1_17x": "/Users/jiwoo/Movies/이현쇼츠_기말_07/yt_1.17x/초보 실수 1위! curl F 발산정리 피적분함수에 div F 넣지 마세요 [미적분]_1.17x.mp4",
-    "youtube_duration_s": 40.23
+    "youtube_duration_s": 39.1
   }
 ]
